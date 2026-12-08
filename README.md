@@ -52,7 +52,7 @@ SSG separates source truth from its views. A Git repository, document collection
 - **NOT RUN**: not executed.
 - **BLOCKED**: could not execute because of a dependency or environment constraint.
 
-At this stage, implementation and test claims must be marked **NOT RUN** until executed in a real runtime.
+**Latest automated verification:** [CI run #42167516303](https://github.com/metsam-mastem/4/actions/runs/42167516303) passed source compilation and the unit-test suite on 2026-11-06. This verifies the Python reference core only; production readiness, independent lossless reconstruction, cryptographic security review and any device/runtime qualification remain **NOT RUN**.
 
 ## License
 
